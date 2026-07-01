@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VibeCode // Level 6 Developer Workspace</title>
+  <meta name="description" content="Stunning 3D interactive portfolio, AI developer stack, and social media automation hub. Built for Level 6 AI developers.">
+  
+  <!-- Premium Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- 3D Canvas Background Container -->
+  <div id="canvas-container"></div>
+  
+  <!-- Custom Subtle Cursor Element -->
+  <div id="custom-cursor"></div>
+  <div id="custom-cursor-dot"></div>
+
+  <!-- Header -->
+  <header>
+    <div class="logo-area">
+      <span class="logo-text">VIBE<span class="highlight">CODE</span></span>
+      <span class="version-badge">v2.8.0</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#hero" class="nav-item active">Home</a>
+      <a href="#stack" class="nav-item">Stack</a>
+      <a href="#console" class="nav-item">Console</a>
+      <a href="#scheduler" class="nav-item">Pipeline</a>
+    </nav>
+    <div class="status-indicator">
+      <span class="status-lamp"></span>
+      <span class="status-text">AGENT ONLINE [L6]</span>
+    </div>
+  </header>
+
+  <!-- Scroll Container for Lenis -->
+  <main>
+    <!-- Section 1: Hero -->
+    <section id="hero" class="hero-section">
+      <div class="grid-overlay"></div>
+      <div class="hero-content">
+        <div class="subtitle-badge">
+          <span class="pulse-icon">✦</span> CSE STUDENT & AI DEV STACK ARCHITECT
+        </div>
+        <h1 class="hero-title">
+          VIBE CODING<br>
+          <span class="text-gradient">3D INTERACTIVE SPACES</span>
+        </h1>
+        <p class="hero-description">
+          Composing next-generation workflows by connecting UI components, IPC layers, and AI orchestrators. Bridging the gap between automated RPA systems and immersive user interfaces.
+        </p>
+        <div class="hero-actions">
+          <a href="#stack" class="btn btn-primary">
+            <span>EXPLORE WORKSPACE_</span>
+            <div class="btn-glow"></div>
+          </a>
+          <a href="#console" class="btn btn-secondary">
+            <span>INITIALIZE TERMINAL</span>
+          </a>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span class="mouse-icon"><span class="mouse-wheel"></span></span>
+        <span class="scroll-text">SCROLL TO ORBIT</span>
+      </div>
+    </section>
+
+    <!-- Section 2: AI Developer Stack & Connected Connectors -->
+    <section id="stack" class="stack-section">
+      <div class="section-header">
+        <div class="section-tag">// STACK ARCHITECTURE</div>
+        <h2 class="section-title">INTEGRATED CONNECTORS</h2>
+        <p class="section-subtitle">A fully synthesized ecosystem enabling real-time context and action capabilities.</p>
+      </div>
+
+      <div class="stack-diagram-container">
+        <!-- Interactive Node Graph Canvas -->
+        <canvas id="node-graph"></canvas>
+        
+        <div class="stack-grid">
+          <!-- Figma -->
+          <div class="stack-card" data-node="figma">
+            <div class="card-icon figma-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5zM5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5zM12 2h3.5A3.5 3.5 0 0 1 19 5.5v0A3.5 3.5 0 0 1 15.5 9H12V2zM12 9h3.5a3.5 3.5 0 0 1 3.5 3.5v0a3.5 3.5 0 0 1-3.5 3.5H12V9zM5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 0 1-3.5 3.5v0A3.5 3.5 0 0 1 5 19.5z"/></svg>
+            </div>
+            <h3 class="card-title">Figma Context</h3>
+            <p class="card-desc">Translates screen layouts and premium designs directly into functional codebases.</p>
+            <div class="card-status status-active">CONNECTED</div>
+          </div>
+
+          <!-- Supabase -->
+          <div class="stack-card" data-node="supabase">
+            <div class="card-icon supabase-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 class="card-title">Supabase Database</h3>
+            <p class="card-desc">Direct database querying, migration management, and edge function coordination.</p>
+            <div class="card-status status-active">CONNECTED</div>
+          </div>
+
+          <!-- PostHog -->
+          <div class="stack-card" data-node="posthog">
+            <div class="card-icon posthog-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 class="card-title">PostHog Analytics</h3>
+            <p class="card-desc">Analyzes app engagement, funnel drop-offs, and product performance loops.</p>
+            <div class="card-status status-active">CONNECTED</div>
+          </div>
+
+          <!-- Canva -->
+          <div class="stack-card" data-node="canva">
+            <div class="card-icon canva-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            </div>
+            <h3 class="card-title">Canva Design</h3>
+            <p class="card-desc">Automated presentation rendering, social collateral creation, and document publishing.</p>
+            <div class="card-status status-active">CONNECTED</div>
+          </div>
+
+          <!-- Playwright MCP -->
+          <div class="stack-card" data-node="playwright">
+            <div class="card-icon playwright-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h20M12 2v20M5 5l14 14M19 5L5 19"/></svg>
+            </div>
+            <h3 class="card-title">Playwright Browser</h3>
+            <p class="card-desc">Complete browser control, site testing, scraping, and real-time interaction verification.</p>
+            <div class="card-status status-active">CONNECTED</div>
+          </div>
+
+          <!-- GitHub MCP -->
+          <div class="stack-card" data-node="github">
+            <div class="card-icon github-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </div>
+            <h3 class="card-title">GitHub API Node</h3>
+            <p class="card-desc">Creates branches, submits pull requests, tracks active tasks, and performs code reviews.</p>
+            <div class="card-status status-active">CONNECTED</div>
+          </div>
+
+          <!-- OpenClaw Agents -->
+          <div class="stack-card" data-node="openclaw">
+            <div class="card-icon openclaw-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="card-title">OpenClaw SOULs</h3>
+            <p class="card-desc">Executes autonomous agent behaviors configured via localized templates.</p>
+            <div class="card-status status-active">CONNECTED</div>
+          </div>
+
+          <!-- tldraw -->
+          <div class="stack-card" data-node="tldraw">
+            <div class="card-icon tldraw-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            </div>
+            <h3 class="card-title">tldraw Canvas</h3>
+            <p class="card-desc">Constructs system architecture layouts, mind maps, and live workflow charts.</p>
+            <div class="card-status status-active">CONNECTED</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive Developer Console -->
+    <section id="console" class="console-section">
+      <div class="section-header">
+        <div class="section-tag">// INTERACTIVE SHELL</div>
+        <h2 class="section-title">RETRO-FUTURE TERMINAL</h2>
+        <p class="section-subtitle">Directly query the developer environment and trigger pipeline actions.</p>
+      </div>
+
+      <div class="terminal-container">
+        <div class="terminal-header">
+          <div class="terminal-buttons">
+            <span class="btn-dot close"></span>
+            <span class="btn-dot minimize"></span>
+            <span class="btn-dot expand"></span>
+          </div>
+          <span class="terminal-title">zsh — dama.praveen@vibecode: ~/ai-stack</span>
+          <span class="terminal-info">VibeCode OS v2.8</span>
+        </div>
+        <div class="terminal-body" id="terminal-body">
+          <div class="terminal-line">Welcome to VibeCode Core Workspace Console.</div>
+          <div class="terminal-line">System status: <span class="text-success">ONLINE</span> | Security: <span class="text-cyan">OPTIMAL</span> | Host Level: <span class="text-violet">LEVEL 6</span></div>
+          <div class="terminal-line">Type <span class="command-highlight">help</span> to view available system routines.</div>
+          <div class="terminal-line"><br></div>
+          <div id="terminal-output-container"></div>
+          <div class="terminal-input-line">
+            <span class="terminal-prompt">dama.praveen@vibecode:~$</span>
+            <input type="text" id="terminal-input" autocomplete="off" autofocus spellcheck="false">
+          </div>
+        </div>
+        <div class="terminal-footer">
+          <div class="quick-commands">
+            <span class="quick-tag">QUICK ROUTINES:</span>
+            <button class="cmd-btn" data-cmd="help">help</button>
+            <button class="cmd-btn" data-cmd="stack">stack</button>
+            <button class="cmd-btn" data-cmd="level">level</button>
+            <button class="cmd-btn" data-cmd="social">social</button>
+            <button class="cmd-btn" data-cmd="vibe">vibe</button>
+            <button class="cmd-btn" data-cmd="clear">clear</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Social Content Pipeline -->
+    <section id="scheduler" class="scheduler-section">
+      <div class="section-header">
+        <div class="section-tag">// CONTENT CONTEXT</div>
+        <h2 class="section-title">POSTIZ + n8n AUTOMATION PIPELINE</h2>
+        <p class="section-subtitle">Simulate cross-posting content through automated agent verification loops.</p>
+      </div>
+
+      <div class="pipeline-split">
+        <!-- Content Composer Panel -->
+        <div class="composer-panel glass-panel">
+          <div class="panel-header">
+            <h3>Pipeline Composer</h3>
+            <span class="badge badge-indigo">Ready</span>
+          </div>
+          <div class="panel-body">
+            <label for="post-content">Write content or prompt agent to draft post:</label>
+            <textarea id="post-content" placeholder="E.g., Composing multi-agent workflows using Supabase, Figma, and Playwright MCP. Vibe coding at Level 6! 🚀 #AI #WebDev #RPA"></textarea>
+            
+            <div class="platform-selection">
+              <label>Select Target Channels:</label>
+              <div class="platform-chips">
+                <div class="platform-chip active" data-platform="twitter">Twitter / X</div>
+                <div class="platform-chip active" data-platform="linkedin">LinkedIn</div>
+                <div class="platform-chip" data-platform="instagram">Instagram</div>
+                <div class="platform-chip" data-platform="tiktok">TikTok</div>
+              </div>
+            </div>
+
+            <div class="scheduler-meta">
+              <div class="meta-field">
+                <label for="schedule-time">Trigger Delay:</label>
+                <select id="schedule-time">
+                  <option value="instant">Run Instantly (0s delay)</option>
+                  <option value="1">1 Sec Queue</option>
+                  <option value="3">3 Sec Queue</option>
+                </select>
+              </div>
+            </div>
+            
+            <button id="trigger-pipeline-btn" class="btn btn-primary btn-full">
+              <span>TRIGGER n8n WEBHOOK_</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Automation Flow Panel -->
+        <div class="flow-panel glass-panel">
+          <div class="panel-header">
+            <h3>Execution Flow Status</h3>
+            <span class="flow-status-badge" id="flow-general-status">Idle</span>
+          </div>
+          <div class="panel-body">
+            <div class="flow-steps">
+              <!-- Step 1: Webhook -->
+              <div class="flow-step" id="step-webhook">
+                <div class="step-indicator">
+                  <div class="step-circle">1</div>
+                  <div class="step-line"></div>
+                </div>
+                <div class="step-details">
+                  <h4 class="step-title">n8n Webhook Hooked</h4>
+                  <p class="step-desc">Awaiting payload trigger from VibeCode front-end webhook.</p>
+                  <span class="step-status">Pending</span>
+                </div>
+              </div>
+
+              <!-- Step 2: Agent Parsing -->
+              <div class="flow-step" id="step-agent">
+                <div class="step-indicator">
+                  <div class="step-circle">2</div>
+                  <div class="step-line"></div>
+                </div>
+                <div class="step-details">
+                  <h4 class="step-title">Agent Semantic Parsing</h4>
+                  <p class="step-desc">OpenClaw SOUL analyzer checks tone, tags, and generates platform formats.</p>
+                  <span class="step-status">Pending</span>
+                </div>
+              </div>
+
+              <!-- Step 3: Postiz Queue -->
+              <div class="flow-step" id="step-postiz">
+                <div class="step-indicator">
+                  <div class="step-circle">3</div>
+                  <div class="step-line"></div>
+                </div>
+                <div class="step-details">
+                  <h4 class="step-title">Postiz Queue Dispatch</h4>
+                  <p class="step-desc">Posts are formatted and pushed to scheduled slots on selected platforms.</p>
+                  <span class="step-status">Pending</span>
+                </div>
+              </div>
+
+              <!-- Step 4: Dispatch Complete -->
+              <div class="flow-step" id="step-complete">
+                <div class="step-indicator">
+                  <div class="step-circle">4</div>
+                </div>
+                <div class="step-details">
+                  <h4 class="step-title">Publication Dispatch</h4>
+                  <p class="step-desc">API endpoints are verified. Cross-post successfully dispatched.</p>
+                  <span class="step-status">Pending</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Terminal output inside flow panel -->
+            <div class="flow-console">
+              <div class="flow-console-header">n8n Workflow Execution Logger</div>
+              <div class="flow-console-body" id="flow-console-output">
+                [SYSTEM] Awaiting execution trigger...
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-branding">
+          <div class="logo-text">VIBE<span class="highlight">CODE</span></div>
+          <p class="footer-tagline">Advanced AI Agent Workspace Systems</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigate</h4>
+          <a href="#hero">Home</a>
+          <a href="#stack">Stack</a>
+          <a href="#console">Console</a>
+          <a href="#scheduler">Pipeline</a>
+        </div>
+        <div class="footer-meta">
+          <h4>VibeCode Level 6 System</h4>
+          <p>This workspace integrates multiple MCP agents and Three.js view transitions.</p>
+          <div class="copyright">&copy; 2026 dama.praveen. Powered by Antigravity.</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Script Libraries (CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.27/dist/lenis.min.js"></script>
+  
+  <!-- App JS -->
+  <script src="app.js"></script>
+</body>
+</html>
